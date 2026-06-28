@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Contract Drafting & Freelancing | Lawctopus</title>
+    <meta name="description" content="Become a high-income contract drafting expert and build a successful freelancing career with Lawctopus. Live classes, practical training, and 100+ contract drafts.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo" id="headerLogo">
+                <!-- Lawctopus SVG Shield Logo -->
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2L6 6V15C6 21.1 10.3 26.8 16 28C21.7 26.8 26 21.1 26 15V6L16 2Z" fill="url(#logoGrad)" />
+                    <path d="M16 7L10 9.5V14.5C10 18.3 12.6 21.9 16 22.8C19.4 21.9 22 18.3 22 14.5V9.5L16 7Z" fill="white" opacity="0.3" />
+                    <circle cx="16" cy="14" r="3" fill="white" />
+                    <defs>
+                        <linearGradient id="logoGrad" x1="6" y1="2" x2="26" y2="28" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6366f1" />
+                            <stop offset="1" stop-color="#4f46e5" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Lawctopus</span>
+            </a>
+
+            <!-- Mobile Hamburger Menu Button -->
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#why-join" class="nav-link">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#curriculum" class="nav-link dropdown-toggle">
+                            Courses
+                            <svg class="chevron-down-icon" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-item">Contract Drafting</a></li>
+                            <li><a href="#" class="dropdown-item">Legal Writing</a></li>
+                            <li><a href="#" class="dropdown-item">M&A Law</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            Resources
+                            <svg class="chevron-down-icon" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-item">Blog</a></li>
+                            <li><a href="#" class="dropdown-item">Free Templates</a></li>
+                            <li><a href="#" class="dropdown-item">Career Guide</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#" class="nav-link login-link">Login</a></li>
+                    <li class="nav-item"><a href="#pricing" class="btn btn-primary nav-cta">Enroll Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-container">
+            <!-- Hero Content (Left) -->
+            <div class="hero-content">
+                <div class="badge-tag">
+                    <span class="badge-icon">⭐</span>
+                    EXPERT LEVEL
+                </div>
+                <h1 class="hero-title">
+                    Mastering Contract <br>
+                    <span class="text-gradient">Drafting & Freelancing</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Become a high-income contract drafting expert and build a successful freelancing career.
+                </p>
+                <ul class="hero-checkmarks">
+                    <li>
+                        <span class="checkmark-circle">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        Live Classes & Practical Training
+                    </li>
+                    <li>
+                        <span class="checkmark-circle">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        Draft 100+ Contracts
+                    </li>
+                    <li>
+                        <span class="checkmark-circle">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        Freelancing & Client Acquisition
+                    </li>
+                    <li>
+                        <span class="checkmark-circle">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        Mentorship & Certification
+                    </li>
+                </ul>
+                <div class="hero-actions">
+                    <a href="#pricing" class="btn btn-primary btn-large">Enroll Now</a>
+                    <a href="#" class="btn btn-secondary btn-large">Download Brochure</a>
+                </div>
+            </div>
+
+            <!-- Hero Video/Card Presentation (Right) -->
+            <div class="hero-visual">
+                <div class="course-card-wrapper">
+                    <!-- Custom Course Card Visual with Generated Photo Background -->
+                    <div class="course-card-container" style="background-image: url('assets/course_cover_bg.png');">
+                        <div class="card-overlay"></div>
+                        <div class="card-content-top">
+                            <div class="card-brand">
+                                <svg class="logo-icon-small" width="20" height="20" viewBox="0 0 32 32" fill="none">
+                                    <path d="M16 2L6 6V15C6 21.1 10.3 26.8 16 28C21.7 26.8 26 21.1 26 15V6L16 2Z" fill="#6366f1" />
+                                    <path d="M16 7L10 9.5V14.5C10 18.3 12.6 21.9 16 22.8C19.4 21.9 22 18.3 22 14.5V9.5L16 7Z" fill="white" opacity="0.3" />
+                                </svg>
+                                <span>Lawctopus</span>
+                            </div>
+                            <div class="card-badge">
+                                <span>⚡</span> EXPERT LEVEL
+                            </div>
+                        </div>
+                        <div class="card-content-middle">
+                            <h2 class="card-title">MASTERING CONTRACT DRAFTING & FREELANCING</h2>
+                        </div>
+                        <button class="play-button" id="watchOverviewBtn" aria-label="Watch Course Overview">
+                            <span class="play-icon">
+                                <svg width="18" height="20" viewBox="0 0 18 20" fill="none"><path d="M2.5 1.5L16 10L2.5 18.5V1.5Z" fill="#4f46e5" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round"/></svg>
+                            </span>
+                            <span class="play-text">Watch Course Overview</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar Section -->
+    <section class="stats-bar-section">
+        <div class="container">
+            <div class="stats-bar-grid">
+                <div class="stats-item">
+                    <div class="stats-icon icon-purple">
+                        <!-- Module / Grid SVG -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+                    </div>
+                    <div class="stats-text">
+                        <span class="stats-number">8+</span>
+                        <span class="stats-label">Modules</span>
+                    </div>
+                </div>
+                <div class="stats-item">
+                    <div class="stats-icon icon-blue">
+                        <!-- Contract / Document SVG -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <div class="stats-text">
+                        <span class="stats-number">100+</span>
+                        <span class="stats-label">Contracts</span>
+                    </div>
+                </div>
+                <div class="stats-item">
+                    <div class="stats-icon icon-green">
+                        <!-- Live / Video SVG -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                    </div>
+                    <div class="stats-text">
+                        <span class="stats-number">15+</span>
+                        <span class="stats-label">Live Sessions</span>
+                    </div>
+                </div>
+                <div class="stats-item">
+                    <div class="stats-icon icon-orange">
+                        <!-- Certificate SVG -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                    </div>
+                    <div class="stats-text">
+                        <span class="stats-number">Certificate</span>
+                        <span class="stats-label">of Completion</span>
+                    </div>
+                </div>
+                <div class="stats-item">
+                    <div class="stats-icon icon-red">
+                        <!-- Shield/Access SVG -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <div class="stats-text">
+                        <span class="stats-number">Lifetime</span>
+                        <span class="stats-label">Access</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Join Section -->
+    <section class="section why-join-section" id="why-join">
+        <div class="container">
+            <h2 class="section-title text-center">Why Join <span class="text-indigo">Lawctopus</span>?</h2>
+            <div class="why-join-grid">
+                <div class="why-card">
+                    <div class="why-card-icon-container bg-light-purple">
+                        <!-- High Income Icon -->
+                        <svg class="text-indigo" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3 class="why-card-title">High Income Skill</h3>
+                    <p class="why-card-desc">Contract drafting is one of the highest paying legal skills in today's market.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card-icon-container bg-light-green">
+                        <!-- Practical Learning Icon -->
+                        <svg class="text-green" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3 class="why-card-title">Practical Learning</h3>
+                    <p class="why-card-desc">Learn by drafting real-world contracts with step-by-step guidance.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card-icon-container bg-light-orange">
+                        <!-- Freelancing Focused Icon -->
+                        <svg class="text-orange" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 21v-2a4 4 0 0 0-3-3.87"/></svg>
+                    </div>
+                    <h3 class="why-card-title">Freelancing Focused</h3>
+                    <p class="why-card-desc">Get trained to find clients, price your services and build your brand.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card-icon-container bg-light-blue">
+                        <!-- Expert Mentorship Icon -->
+                        <svg class="text-blue" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3 class="why-card-title">Expert Mentorship</h3>
+                    <p class="why-card-desc">Learn from experienced lawyers and industry professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You'll Learn Section -->
+    <section class="section what-you-learn-section" id="learn">
+        <div class="container">
+            <h2 class="section-title text-center">What <span class="text-indigo">You'll Learn</span></h2>
+            <div class="learn-grid">
+                <div class="learn-column">
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Legal Basics for Contract Drafting</span>
+                    </div>
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Essential Clauses & Their Applications</span>
+                    </div>
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Drafting Service Agreements</span>
+                    </div>
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>NDA, Employment & Founder Agreements</span>
+                    </div>
+                </div>
+                <div class="learn-column">
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Commercial & Vendor Agreements</span>
+                    </div>
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Terms & Conditions, Privacy Policy</span>
+                    </div>
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Freelancing - Finding Clients & Platforms</span>
+                    </div>
+                    <div class="learn-item">
+                        <span class="learn-checkmark">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </span>
+                        <span>Pricing, Branding & Scaling Your Practice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Should Enroll Section -->
+    <section class="section who-enroll-section">
+        <div class="container">
+            <h2 class="section-title text-center">Who <span class="text-indigo">Should Enroll</span>?</h2>
+            <div class="who-grid">
+                <div class="who-card">
+                    <div class="who-icon-wrapper">
+                        <!-- Law Students Icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                    </div>
+                    <h3 class="who-card-title">Law Students</h3>
+                    <p class="who-card-desc">Want to build practical skills</p>
+                </div>
+                <div class="who-card">
+                    <div class="who-icon-wrapper">
+                        <!-- Lawyers Icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <h3 class="who-card-title">Lawyers</h3>
+                    <p class="who-card-desc">Who want to specialize</p>
+                </div>
+                <div class="who-card">
+                    <div class="who-icon-wrapper">
+                        <!-- Freelancers Icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3 class="who-card-title">Freelancers</h3>
+                    <p class="who-card-desc">Looking to start or grow their career</p>
+                </div>
+                <div class="who-card">
+                    <div class="who-icon-wrapper">
+                        <!-- Entrepreneurs Icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 22 22 22"/></svg>
+                    </div>
+                    <h3 class="who-card-title">Entrepreneurs</h3>
+                    <p class="who-card-desc">Who want to understand contracts better</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="section mentors-section" id="mentors">
+        <div class="container">
+            <h2 class="section-title text-center">Meet Your Mentors</h2>
+            <div class="mentors-grid">
+                <!-- Mentor 1 -->
+                <div class="mentor-card">
+                    <div class="mentor-img-wrapper">
+                        <img src="assets/mentor_abhyuday.png" alt="Abhyuday Agarwal" class="mentor-img">
+                    </div>
+                    <div class="mentor-info">
+                        <h3 class="mentor-name">Abhyuday Agarwal</h3>
+                        <p class="mentor-title">Co-founder, Lawctopus</p>
+                        <p class="mentor-bio">Experienced lawyer and educator with expertise in contract drafting and negotiation.</p>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="linkedin-link" aria-label="Abhyuday Agarwal LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Mentor 2 -->
+                <div class="mentor-card">
+                    <div class="mentor-img-wrapper">
+                        <img src="assets/mentor_pulkit.png" alt="Pulkit Agarwal" class="mentor-img">
+                    </div>
+                    <div class="mentor-info">
+                        <h3 class="mentor-name">Pulkit Agarwal</h3>
+                        <p class="mentor-title">Co-founder, Lawctopus</p>
+                        <p class="mentor-bio">Legal professional helping thousands of learners build successful legal careers.</p>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="linkedin-link" aria-label="Pulkit Agarwal LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Mentor 3 -->
+                <div class="mentor-card">
+                    <div class="mentor-img-wrapper">
+                        <img src="assets/mentor_rachita.png" alt="Rachita Rana" class="mentor-img">
+                    </div>
+                    <div class="mentor-info">
+                        <h3 class="mentor-name">Rachita Rana</h3>
+                        <p class="mentor-title">Senior Associate</p>
+                        <p class="mentor-bio">Expert in corporate law and commercial contracts with rich industry experience.</p>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="linkedin-link" aria-label="Rachita Rana LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Curriculum Section -->
+    <section class="section curriculum-section dark-section" id="curriculum">
+        <div class="container">
+            <h2 class="section-title text-center text-white">Course Curriculum</h2>
+            <div class="curriculum-timeline">
+                <!-- Module 1 -->
+                <div class="timeline-step">
+                    <div class="step-icon-wrapper">
+                        <div class="step-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H18m-14 2.5A2.5 2.5 0 0 0 6.5 22H18M4 19.5V5A2.5 2.5 0 0 1 6.5 2.5H18v14H6.5a2.5 2.5 0 0 0-2.5 2.5z"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-details">
+                        <h4 class="step-module">Module 1</h4>
+                        <p class="step-desc">Introduction to Contracts</p>
+                    </div>
+                </div>
+                <!-- Module 2 -->
+                <div class="timeline-step">
+                    <div class="step-icon-wrapper">
+                        <div class="step-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-details">
+                        <h4 class="step-module">Module 2</h4>
+                        <p class="step-desc">Essential Clauses Deep Dive</p>
+                    </div>
+                </div>
+                <!-- Module 3 (Active/Highlighted) -->
+                <div class="timeline-step active">
+                    <div class="step-icon-wrapper">
+                        <div class="step-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-details">
+                        <h4 class="step-module text-orange">Module 3</h4>
+                        <p class="step-desc text-white">Commercial Contracts</p>
+                    </div>
+                </div>
+                <!-- Module 4 -->
+                <div class="timeline-step">
+                    <div class="step-icon-wrapper">
+                        <div class="step-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-details">
+                        <h4 class="step-module">Module 4</h4>
+                        <p class="step-desc">Employment & Founder Agreements</p>
+                    </div>
+                </div>
+                <!-- Module 5 -->
+                <div class="timeline-step">
+                    <div class="step-icon-wrapper">
+                        <div class="step-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-details">
+                        <h4 class="step-module">Module 5</h4>
+                        <p class="step-desc">Freelancing & Client Acquisition</p>
+                    </div>
+                </div>
+                <!-- Module 6 -->
+                <div class="timeline-step">
+                    <div class="step-icon-wrapper">
+                        <div class="step-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-details">
+                        <h4 class="step-module">Module 6</h4>
+                        <p class="step-desc">Practice, Pricing & Growth</p>
+                    </div>
+                </div>
+            </div>
+            <div class="curriculum-cta-container">
+                <a href="#" class="curriculum-link" id="detailedCurriculumBtn">
+                    View Detailed Curriculum
+                    <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 6H15M15 6L10 1M15 6L10 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title text-center">What Our <span class="text-indigo">Learners</span> Say</h2>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"This course transformed the way I draft contracts. The practical approach and real examples are amazing!"</p>
+                    <div class="learner-profile">
+                        <div class="learner-details">
+                            <span class="learner-name">- Ananya Sharma</span>
+                            <span class="learner-role">Law Student</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"I started getting freelance clients even before completing the course. Highly recommended!"</p>
+                    <div class="learner-profile">
+                        <div class="learner-details">
+                            <span class="learner-name">- Karan Mehta</span>
+                            <span class="learner-role">Freelance Lawyer</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The best investment I made for my legal career. Worth every penny!"</p>
+                    <div class="learner-profile">
+                        <div class="learner-details">
+                            <span class="learner-name">- Sneha Verma</span>
+                            <span class="learner-role">Legal Associate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <h2 class="section-title text-center">Invest in Your Future</h2>
+            <div class="pricing-card-wrapper">
+                <div class="pricing-card">
+                    <!-- Price block -->
+                    <div class="pricing-left">
+                        <div class="price-container">
+                            <span class="price-symbol">₹</span>
+                            <span class="price-main">24,999</span>
+                        </div>
+                        <div class="price-original-container">
+                            <span class="price-original">₹39,999</span>
+                            <span class="price-discount">37% OFF</span>
+                        </div>
+                    </div>
+                    <!-- Features checklist -->
+                    <div class="pricing-middle">
+                        <ul class="pricing-list">
+                            <li>
+                                <svg class="list-check-icon" width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 6L5.5 10.5L15 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span>Live Classes + Recordings</span>
+                            </li>
+                            <li>
+                                <svg class="list-check-icon" width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 6L5.5 10.5L15 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span>Draft 100+ Contracts</span>
+                            </li>
+                            <li>
+                                <svg class="list-check-icon" width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 6L5.5 10.5L15 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span>Certificate of Completion</span>
+                            </li>
+                            <li>
+                                <svg class="list-check-icon" width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 6L5.5 10.5L15 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span>Lifetime Access</span>
+                            </li>
+                            <li>
+                                <svg class="list-check-icon" width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 6L5.5 10.5L15 1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <span>Mentorship & Community Access</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Buy details -->
+                    <div class="pricing-right">
+                        <a href="#" class="btn btn-primary btn-large w-100" id="enrollNowBtn">Enroll Now</a>
+                        <p class="pricing-note">EMI options available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faqs">
+        <div class="container">
+            <h2 class="section-title text-center">Frequently Asked <span class="text-indigo">Questions</span></h2>
+            <div class="faq-grid">
+                <!-- Column 1 -->
+                <div class="faq-column">
+                    <details class="faq-item" name="faq-accordion-1">
+                        <summary class="faq-question">
+                            <span>Is this course suitable for law students?</span>
+                            <span class="faq-icon-arrow">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Yes, absolutely. The course starts from the absolute basics of contract drafting and goes all the way to advanced strategies, making it highly valuable for law students who want to build industry-ready practical skills.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq-accordion-1">
+                        <summary class="faq-question">
+                            <span>Will I get a certificate?</span>
+                            <span class="faq-icon-arrow">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Yes, upon successfully meeting the course requirements (attending live sessions and submitting assignments), you will receive a verified Certificate of Completion from Lawctopus that you can share on LinkedIn.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq-accordion-1">
+                        <summary class="faq-question">
+                            <span>How is this course different from others?</span>
+                            <span class="faq-icon-arrow">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Unlike purely theoretical courses, this course provides hands-on practical learning, covers the freelancing and client-acquisition aspects of legal work, and features direct mentorship from top industry experts.</p>
+                        </div>
+                    </details>
+                </div>
+                <!-- Column 2 -->
+                <div class="faq-column">
+                    <details class="faq-item" name="faq-accordion-2">
+                        <summary class="faq-question">
+                            <span>Do I need prior experience?</span>
+                            <span class="faq-icon-arrow">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>No prior contract drafting experience is required. Basic understanding of contract law principles is helpful, but we cover the essential concepts systematically within the course modules.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq-accordion-2">
+                        <summary class="faq-question">
+                            <span>Can I access recordings?</span>
+                            <span class="faq-icon-arrow">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Yes! Every live session is recorded. You will get lifetime access to all course materials, templates, worksheets, and session recordings through our student portal.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq-accordion-2">
+                        <summary class="faq-question">
+                            <span>What if I have more questions?</span>
+                            <span class="faq-icon-arrow">
+                                <svg width="12" height="8" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>You can contact our support team at hello@lawctopus.com or reach out to us on WhatsApp. We also hold regular Q&A sessions within our private Slack community for enrolled students.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner Section -->
+    <section class="section cta-banner-section">
+        <div class="container">
+            <div class="cta-banner">
+                <div class="cta-banner-content">
+                    <div class="cta-banner-icon">
+                        <!-- Custom document & pen SVG logo -->
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <div class="cta-banner-text">
+                        <h3 class="cta-banner-title">Ready to become a Contract Drafting Expert?</h3>
+                        <p class="cta-banner-subtitle">Join thousands of learners and start your high-income legal career today.</p>
+                    </div>
+                </div>
+                <div class="cta-banner-action">
+                    <a href="#pricing" class="btn btn-white btn-large">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Branding -->
+                <div class="footer-col footer-brand-col">
+                    <a href="#" class="logo footer-logo">
+                        <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2L6 6V15C6 21.1 10.3 26.8 16 28C21.7 26.8 26 21.1 26 15V6L16 2Z" fill="#6366f1"/>
+                            <path d="M16 7L10 9.5V14.5C10 18.3 12.6 21.9 16 22.8C19.4 21.9 22 18.3 22 14.5V9.5L16 7Z" fill="white" opacity="0.3"/>
+                        </svg>
+                        <span class="logo-text text-white">Lawctopus</span>
+                    </a>
+                    <p class="footer-desc">Empowering legal professionals with practical knowledge.</p>
+                </div>
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#why-join">About Us</a></li>
+                        <li><a href="#curriculum">Courses</a></li>
+                        <li><a href="#learn">Resources</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <!-- Legal -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Us -->
+                <div class="footer-col footer-contact-col">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-contact-info">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <a href="mailto:hello@lawctopus.com">hello@lawctopus.com</a>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+910000000000">+91 00000 00000</a>
+                        </li>
+                    </ul>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Lawctopus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
